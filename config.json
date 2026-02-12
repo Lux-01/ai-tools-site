@@ -1,0 +1,22 @@
+{
+  "site": {
+    "name": "AI Tool Scout",
+    "url": "https://tem-ai-tools.github.io",
+    "description": "Unbiased reviews of AI tools that actually save time",
+    "niche": "ai-productivity-tools",
+    "target": "solopreneurs and small teams"
+  },
+  "monetization": {
+    "affiliate_programs": [
+      {"name": "Notion", "commission": "50% first year", "url": "https://affiliate.notion.so"},
+      {"name": "Copy.ai", "commission": "25% recurring", "url": "https://www.copy.ai/affiliates"},
+      {"name": "Descript", "commission": "$10-100 per sale", "url": "https://www.descript.com/affiliates"},
+      {"name": "Grammarly", "commission": "$0.20-20 per conversion", "url": "https://www.grammarly.com/affiliates"}
+    ]
+  },
+  "content_strategy": {
+    "articles_per_day": 3,
+    "focus_areas": ["ai writing tools", "ai video tools", "ai automation", "ai research tools"],
+    "content_types": ["vs comparisons", "best of lists", "deep reviews", "workflow guides"]
+  }
+}
